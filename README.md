@@ -3,7 +3,7 @@
 <a href="mailto:hello@wwel.sh"><img src="https://img.shields.io/badge/contact-hello%40wwel.sh-21262d?style=flat-square&labelColor=0d1117" alt="Contact"></a> <a href="https://wwel.sh"><img src="https://img.shields.io/badge/portfolio-21262d?style=flat-square" alt="Portfolio"></a> <a href="https://docs.wwel.sh"><img src="https://img.shields.io/badge/docs-21262d?style=flat-square" alt="Docs"></a> <a href="https://vitals.wwel.sh"><img src="https://img.shields.io/badge/vitals-21262d?style=flat-square" alt="Vitals"></a> <a href="https://wwelsh.up.railway.app/status/uptime"><img src="https://img.shields.io/badge/uptime-21262d?style=flat-square" alt="Uptime"></a>
 
 <sub>Go · Rust · Zig · Python · TypeScript · JavaScript · Kotlin · C++ · Svelte</sub><br>
-<sub>Certifications: LFD121 Developing Secure Software · Google Cybersecurity Professional Certificate · CompTIA Security+ (in progress)</sub><br>
+<sub>Certifications: CompTIA Security+ · LFD121 Developing Secure Software · Google Cybersecurity Professional Certificate</sub><br>
 <!-- GITHUB_STATS:START -->
 <sub>Last 14 days: <b>1,933</b> clones · <b>97</b> visitors</sub>
 <!-- GITHUB_STATS:END -->
