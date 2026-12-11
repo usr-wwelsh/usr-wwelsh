@@ -2,8 +2,8 @@ name: Update GitHub Stats
 
 on:
   schedule:
-    # Runs every day at midnight EST (5 AM UTC)
-    - cron: '0 5 * * *'
+    # Runs every day at 00:23 EST (5:23 UTC)
+    - cron: '23 5 * * *'
   workflow_dispatch: # Allows manual trigger from Actions tab
 
 jobs:

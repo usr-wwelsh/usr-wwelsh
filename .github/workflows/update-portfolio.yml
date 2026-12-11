@@ -2,8 +2,8 @@ name: Update Portfolio Stats
 
 on:
   schedule:
-    # Runs every day at midnight EST (5 AM UTC)
-    - cron: '0 5 * * *'
+    # Runs every day at 00:41 EST (5:41 UTC)
+    - cron: '41 5 * * *'
   workflow_dispatch: # Allows manual trigger from Actions tab
 
 jobs:
