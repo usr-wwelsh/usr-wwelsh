@@ -1,5 +1,135 @@
 {
   "current": {
+    "date": "2026-12-12",
+    "repos": {
+      "Answerable": {
+        "clones": 45,
+        "stars": 0,
+        "visitors": 0
+      },
+      "Blopple": {
+        "clones": 50,
+        "stars": 2,
+        "visitors": 0
+      },
+      "Dependadocs": {
+        "clones": 36,
+        "stars": 0,
+        "visitors": 1
+      },
+      "Mood-Detector": {
+        "clones": 125,
+        "stars": 12,
+        "visitors": 27
+      },
+      "Research-Digest": {
+        "clones": 168,
+        "stars": 1,
+        "visitors": 1
+      },
+      "amazin-man": {
+        "clones": 32,
+        "stars": 0,
+        "visitors": 1
+      },
+      "botdocs": {
+        "clones": 60,
+        "stars": 1,
+        "visitors": 0
+      },
+      "cde-wallpaper": {
+        "clones": 55,
+        "stars": 2,
+        "visitors": 3
+      },
+      "digest-finetune": {
+        "clones": 39,
+        "stars": 0,
+        "visitors": 0
+      },
+      "dominion-tracker": {
+        "clones": 40,
+        "stars": 0,
+        "visitors": 0
+      },
+      "emotional-contamination": {
+        "clones": 30,
+        "stars": 0,
+        "visitors": 1
+      },
+      "fanoutd": {
+        "clones": 54,
+        "stars": 0,
+        "visitors": 0
+      },
+      "git-digest": {
+        "clones": 37,
+        "stars": 1,
+        "visitors": 1
+      },
+      "git-gallery": {
+        "clones": 34,
+        "stars": 0,
+        "visitors": 1
+      },
+      "go-course": {
+        "clones": 42,
+        "stars": 0,
+        "visitors": 0
+      },
+      "homelab": {
+        "clones": 756,
+        "stars": 0,
+        "visitors": 12
+      },
+      "init-launcher": {
+        "clones": 35,
+        "stars": 1,
+        "visitors": 8
+      },
+      "jobSeeker": {
+        "clones": 31,
+        "stars": 0,
+        "visitors": 2
+      },
+      "karaoke-maker": {
+        "clones": 36,
+        "stars": 0,
+        "visitors": 11
+      },
+      "omniMux": {
+        "clones": 183,
+        "stars": 3,
+        "visitors": 7
+      },
+      "path-of-python": {
+        "clones": 56,
+        "stars": 1,
+        "visitors": 2
+      },
+      "socialChat": {
+        "clones": 57,
+        "stars": 0,
+        "visitors": 0
+      },
+      "turbolab": {
+        "clones": 37,
+        "stars": 0,
+        "visitors": 0
+      },
+      "vitalSVG": {
+        "clones": 100,
+        "stars": 0,
+        "visitors": 2
+      },
+      "zweek-lisp": {
+        "clones": 31,
+        "stars": 0,
+        "visitors": 0
+      }
+    }
+  },
+  "previous": {
     "date": "2026-12-11",
     "repos": {
       "Answerable": {
@@ -119,136 +249,6 @@
       },
       "vitalSVG": {
         "clones": 101,
-        "stars": 0,
-        "visitors": 2
-      },
-      "zweek-lisp": {
-        "clones": 30,
-        "stars": 0,
-        "visitors": 0
-      }
-    }
-  },
-  "previous": {
-    "date": "2026-12-10",
-    "repos": {
-      "Answerable": {
-        "clones": 45,
-        "stars": 0,
-        "visitors": 0
-      },
-      "Blopple": {
-        "clones": 50,
-        "stars": 2,
-        "visitors": 0
-      },
-      "Dependadocs": {
-        "clones": 39,
-        "stars": 0,
-        "visitors": 1
-      },
-      "Mood-Detector": {
-        "clones": 150,
-        "stars": 12,
-        "visitors": 32
-      },
-      "Research-Digest": {
-        "clones": 161,
-        "stars": 1,
-        "visitors": 2
-      },
-      "amazin-man": {
-        "clones": 32,
-        "stars": 0,
-        "visitors": 0
-      },
-      "botdocs": {
-        "clones": 66,
-        "stars": 1,
-        "visitors": 0
-      },
-      "cde-wallpaper": {
-        "clones": 60,
-        "stars": 2,
-        "visitors": 3
-      },
-      "digest-finetune": {
-        "clones": 42,
-        "stars": 0,
-        "visitors": 0
-      },
-      "dominion-tracker": {
-        "clones": 46,
-        "stars": 0,
-        "visitors": 0
-      },
-      "emotional-contamination": {
-        "clones": 29,
-        "stars": 0,
-        "visitors": 1
-      },
-      "fanoutd": {
-        "clones": 58,
-        "stars": 0,
-        "visitors": 0
-      },
-      "git-digest": {
-        "clones": 42,
-        "stars": 0,
-        "visitors": 1
-      },
-      "git-gallery": {
-        "clones": 32,
-        "stars": 0,
-        "visitors": 1
-      },
-      "go-course": {
-        "clones": 42,
-        "stars": 0,
-        "visitors": 0
-      },
-      "homelab": {
-        "clones": 720,
-        "stars": 0,
-        "visitors": 10
-      },
-      "init-launcher": {
-        "clones": 41,
-        "stars": 1,
-        "visitors": 10
-      },
-      "jobSeeker": {
-        "clones": 32,
-        "stars": 0,
-        "visitors": 2
-      },
-      "karaoke-maker": {
-        "clones": 32,
-        "stars": 0,
-        "visitors": 11
-      },
-      "omniMux": {
-        "clones": 200,
-        "stars": 3,
-        "visitors": 10
-      },
-      "path-of-python": {
-        "clones": 55,
-        "stars": 1,
-        "visitors": 2
-      },
-      "socialChat": {
-        "clones": 63,
-        "stars": 0,
-        "visitors": 0
-      },
-      "turbolab": {
-        "clones": 57,
-        "stars": 0,
-        "visitors": 0
-      },
-      "vitalSVG": {
-        "clones": 105,
         "stars": 0,
         "visitors": 2
       },
