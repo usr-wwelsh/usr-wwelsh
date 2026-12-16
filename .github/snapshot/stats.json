@@ -8,32 +8,32 @@
         "visitors": 0
       },
       "Blopple": {
-        "clones": 52,
+        "clones": 46,
         "stars": 2,
         "visitors": 0
       },
       "Dependadocs": {
-        "clones": 35,
+        "clones": 37,
         "stars": 0,
         "visitors": 1
       },
       "Mood-Detector": {
-        "clones": 122,
+        "clones": 114,
         "stars": 12,
-        "visitors": 24
+        "visitors": 25
       },
       "Research-Digest": {
-        "clones": 167,
+        "clones": 156,
         "stars": 1,
         "visitors": 3
       },
       "amazin-man": {
-        "clones": 33,
+        "clones": 34,
         "stars": 0,
         "visitors": 1
       },
       "botdocs": {
-        "clones": 63,
+        "clones": 61,
         "stars": 1,
         "visitors": 0
       },
@@ -43,32 +43,32 @@
         "visitors": 4
       },
       "digest-finetune": {
-        "clones": 40,
+        "clones": 35,
         "stars": 0,
         "visitors": 0
       },
       "dominion-tracker": {
-        "clones": 43,
+        "clones": 47,
         "stars": 0,
         "visitors": 0
       },
       "emotional-contamination": {
-        "clones": 31,
+        "clones": 33,
         "stars": 0,
         "visitors": 1
       },
       "fanoutd": {
-        "clones": 57,
+        "clones": 52,
         "stars": 0,
         "visitors": 0
       },
       "git-digest": {
-        "clones": 36,
+        "clones": 35,
         "stars": 1,
         "visitors": 2
       },
       "git-gallery": {
-        "clones": 36,
+        "clones": 37,
         "stars": 0,
         "visitors": 1
       },
@@ -78,52 +78,52 @@
         "visitors": 0
       },
       "homelab": {
-        "clones": 794,
+        "clones": 759,
         "stars": 0,
-        "visitors": 12
+        "visitors": 16
       },
       "init-launcher": {
-        "clones": 36,
+        "clones": 35,
         "stars": 1,
-        "visitors": 8
+        "visitors": 7
       },
       "jobSeeker": {
         "clones": 31,
         "stars": 0,
-        "visitors": 2
+        "visitors": 1
       },
       "karaoke-maker": {
-        "clones": 37,
+        "clones": 39,
         "stars": 0,
-        "visitors": 10
+        "visitors": 9
       },
       "omniMux": {
-        "clones": 180,
+        "clones": 217,
         "stars": 3,
         "visitors": 7
       },
       "path-of-python": {
-        "clones": 61,
+        "clones": 63,
         "stars": 1,
         "visitors": 1
       },
       "socialChat": {
-        "clones": 59,
+        "clones": 50,
         "stars": 0,
         "visitors": 0
       },
       "turbolab": {
-        "clones": 39,
+        "clones": 38,
         "stars": 0,
         "visitors": 0
       },
       "vitalSVG": {
-        "clones": 102,
+        "clones": 97,
         "stars": 0,
         "visitors": 2
       },
       "zweek-lisp": {
-        "clones": 31,
+        "clones": 32,
         "stars": 0,
         "visitors": 0
       }
