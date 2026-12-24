@@ -52,6 +52,7 @@ jobs:
           # Check if there are changes
           if ! git diff --quiet --staged; then
             git commit -m "Update GitHub stats"
+            git pull --rebase
             git push
             echo "Portfolio updated successfully"
           else
